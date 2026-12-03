@@ -271,7 +271,7 @@
      "titulo": "Antes de sair",
      "itens": [
       {
-       "texto": "PRIORIDADE: Conferir o nível de combustível antes de movimentar o veículo, em qualquer carro e qualquer origem (estoque, consignado ou zero km); tanque insuficiente para o trajeto é abastecido antes da saída",
+       "texto": "PRIORIDADE: Conferir o nível de combustível antes de movimentar o veículo, em qualquer carro e qualquer origem (estoque, consignado ou zero km); tanque insuficiente para o trajeto é abastecido antes da saída; em veículo híbrido, conferir também a carga da bateria",
        "quem": "Motorista / Consultor",
        "origens": [
         "Todos"
@@ -1490,7 +1490,7 @@
     "fase": "3",
     "fase_titulo": "Translado do veículo",
     "grupo": "Antes de sair",
-    "texto": "PRIORIDADE: Conferir o nível de combustível antes de movimentar o veículo, em qualquer carro e qualquer origem (estoque, consignado ou zero km); tanque insuficiente para o trajeto é abastecido antes da saída",
+    "texto": "PRIORIDADE: Conferir o nível de combustível antes de movimentar o veículo, em qualquer carro e qualquer origem (estoque, consignado ou zero km); tanque insuficiente para o trajeto é abastecido antes da saída; em veículo híbrido, conferir também a carga da bateria",
     "quem": "Motorista / Consultor",
     "origens": [
      "Todos"
@@ -2460,7 +2460,7 @@
     "fase": "3",
     "fase_titulo": "Translado do veículo",
     "grupo": "Antes de sair",
-    "texto": "PRIORIDADE: Conferir o nível de combustível antes de movimentar o veículo, em qualquer carro e qualquer origem (estoque, consignado ou zero km); tanque insuficiente para o trajeto é abastecido antes da saída",
+    "texto": "PRIORIDADE: Conferir o nível de combustível antes de movimentar o veículo, em qualquer carro e qualquer origem (estoque, consignado ou zero km); tanque insuficiente para o trajeto é abastecido antes da saída; em veículo híbrido, conferir também a carga da bateria",
     "quem": "Motorista / Consultor",
     "origens": [
      "Todos"

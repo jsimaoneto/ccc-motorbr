@@ -221,7 +221,7 @@
       [
         "Em cada atendimento",
         [
-          "PRIORIDADE: Nenhum veículo se move (test drive, translado ou entrega) sem conferir o nível de combustível, seja de estoque ou consignado",
+          "PRIORIDADE: Nenhum veículo se move (test drive, translado ou entrega) sem conferir o nível de combustível e, no híbrido, a carga da bateria, seja de estoque ou consignado",
           "Ouvir a necessidade do cliente antes de apresentar o veículo",
           "Informar ano, versão, quilometragem e condição real, sem omitir detalhes",
           "Test drive com CNH do cliente conferida e rota definida",
@@ -650,7 +650,7 @@
       [
         "Antes de cada deslocamento",
         [
-          "PRIORIDADE: Conferir o nível de combustível antes de movimentar o veículo — todo carro, de estoque ou consignado; tanque insuficiente para o trajeto é abastecido antes da saída",
+          "PRIORIDADE: Conferir o nível de combustível antes de movimentar o veículo — todo carro, de estoque ou consignado; tanque insuficiente para o trajeto é abastecido antes da saída e, em veículo híbrido, conferir também a carga da bateria",
           "CNH válida e documentos do veículo em mãos",
           "Antes de sair para levar ou buscar qualquer veículo, por qualquer finalidade: fotos do veículo por fora",
           "Fotos dos detalhes que mereçam destaque: defeitos, alterações, marcas, estado externo, acessórios e pneus",

@@ -42,16 +42,16 @@
       "nota": "O documento oficial da empresa e o guia do processo de vendas.",
       "arquivos": [
         {
-          "nome": "Manual Organizacional ABNT v1.4",
+          "nome": "Manual Organizacional ABNT v1.5",
           "ext": "docx",
           "tam": "140 KB",
-          "arq": "arquivos/Manual_Organizacional_MotorBR_ABNT_v1.4.docx"
+          "arq": "arquivos/Manual_Organizacional_MotorBR_ABNT.docx"
         },
         {
-          "nome": "Manual Organizacional ABNT v1.4",
+          "nome": "Manual Organizacional ABNT v1.5",
           "ext": "pdf",
           "tam": "1,5 MB",
-          "arq": "arquivos/Manual_Organizacional_MotorBR_ABNT_v1.4.pdf"
+          "arq": "arquivos/Manual_Organizacional_MotorBR_ABNT.pdf"
         },
         {
           "nome": "Manual Guia do Processo de Vendas",
