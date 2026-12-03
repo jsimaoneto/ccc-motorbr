@@ -2,32 +2,68 @@
   "pasta": "https://drive.google.com/drive/folders/1fpgUZu0NcZXrn_PFRhDkNqL0EgaHSkIR",
   "grupos": [
     {
+      "titulo": "Artes para imprimir (A4)",
+      "nota": "Uma página por cargo: resumo do fluxograma, a regra prioritária e a rotina diária, semanal e mensal. Imprima em A4 e cole na mesa de quem faz.",
+      "arquivos": [
+        {
+          "nome": "Motorista",
+          "ext": "pdf",
+          "arq": "arquivos/Arte_Motorista_MotorBR.pdf",
+          "tam": "342 KB"
+        },
+        {
+          "nome": "Consultor de Vendas",
+          "ext": "pdf",
+          "arq": "arquivos/Arte_Consultor_de_Vendas_MotorBR.pdf",
+          "tam": "344 KB"
+        },
+        {
+          "nome": "Pré-Vendas (SDR)",
+          "ext": "pdf",
+          "arq": "arquivos/Arte_Pre_Vendas_SDR_MotorBR.pdf",
+          "tam": "328 KB"
+        },
+        {
+          "nome": "Social Media · checklist diário",
+          "ext": "pdf",
+          "arq": "arquivos/Checklist_Diario_Social_Media_MotorBR.pdf",
+          "tam": "330 KB"
+        },
+        {
+          "nome": "Social Media · tipos de vídeo",
+          "ext": "pdf",
+          "arq": "arquivos/Tipos_de_Video_MotorBR.pdf",
+          "tam": "376 KB"
+        }
+      ]
+    },
+    {
       "titulo": "Manual e processo",
       "nota": "O documento oficial da empresa e o guia do processo de vendas.",
       "arquivos": [
         {
-          "nome": "Manual Organizacional ABNT v1.2",
+          "nome": "Manual Organizacional ABNT v1.4",
           "ext": "docx",
-          "id": "1gD4bT60eMt-NpsvPX1UWTLn_hoioGjPH",
-          "tam": "139 KB"
+          "tam": "140 KB",
+          "arq": "arquivos/Manual_Organizacional_MotorBR_ABNT_v1.4.docx"
         },
         {
-          "nome": "Manual Organizacional ABNT v1.2",
+          "nome": "Manual Organizacional ABNT v1.4",
           "ext": "pdf",
-          "id": "1rAVAJkQwL3iUNrS_qStI6rQpoNtTFMqQ",
-          "tam": "1,4 MB"
+          "tam": "1,5 MB",
+          "arq": "arquivos/Manual_Organizacional_MotorBR_ABNT_v1.4.pdf"
         },
         {
           "nome": "Manual Guia do Processo de Vendas",
           "ext": "pdf",
-          "id": "1xRVugon3e9zpMnn2F2smfx88G6P7AgId",
-          "tam": "3,2 MB"
+          "tam": "3,2 MB",
+          "arq": "arquivos/Manual_Guia_Processo_de_Vendas_MotorBR.pdf"
         },
         {
           "nome": "Resumo CBO e Checklists de Cargos",
           "ext": "pdf",
-          "id": "1GyyrwC34TiUqu4Jvx_2XrrTwp5XLatn5",
-          "tam": "4,7 MB"
+          "tam": "4,7 MB",
+          "arq": "arquivos/Resumo_CBO_e_Checklists_de_Cargos_MotorBR.pdf"
         }
       ]
     },
@@ -38,17 +74,20 @@
         {
           "nome": "Fluxograma Geral",
           "ext": "docx",
-          "id": "1wLvs-MwxuVIfjHoSbuwvda_9Px4J88_V"
+          "arq": "arquivos/Fluxograma_Geral_MotorBR.docx",
+          "tam": "540 KB"
         },
         {
           "nome": "Fluxograma Atual",
           "ext": "docx",
-          "id": "1QfyK28jSSep7ycwgJv8bcVtDUbs0DbE2"
+          "arq": "arquivos/Fluxograma_Atual_MotorBR.docx",
+          "tam": "540 KB"
         },
         {
           "nome": "Consultor de Vendas",
           "ext": "docx",
-          "id": "1ivgEYZ0FqI47MViSjGZYzGEQB80ljNPT"
+          "arq": "arquivos/Fluxograma_Consultor_de_Vendas_MotorBR.docx",
+          "tam": "530 KB"
         },
         {
           "nome": "Pré-Vendas (SDR)",
@@ -73,7 +112,8 @@
         {
           "nome": "Motorista",
           "ext": "docx",
-          "id": "1cSQ-o3QiiPQA7gF5irv6F_qY7OUKJgRP"
+          "arq": "arquivos/Fluxograma_Motorista_MotorBR.docx",
+          "tam": "524 KB"
         },
         {
           "nome": "Analista de Financiamento e Documentação",
@@ -180,7 +220,8 @@
         {
           "nome": "01 · Consultor de Vendas",
           "ext": "docx",
-          "id": "1ygfo1Y8b6IEYqiOd8g1HsVL0lIr9Fq7d"
+          "arq": "arquivos/Aplicacao_1Dia_01_Consultor_de_Vendas_MotorBR.docx",
+          "tam": "523 KB"
         },
         {
           "nome": "02 · Analista de Financiamento e Documentação",
@@ -200,7 +241,8 @@
         {
           "nome": "08 · Motorista",
           "ext": "docx",
-          "id": "1p8tggJ-Ou2tEzs_HDQg0HkN_eXiJaEdI"
+          "arq": "arquivos/Aplicacao_1Dia_08_Motorista_MotorBR.docx",
+          "tam": "522 KB"
         },
         {
           "nome": "11 · Gerente Administrativo",

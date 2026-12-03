@@ -9,13 +9,18 @@ const esc = (t) => String(t == null ? '' : t)
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
   .replace(/"/g, '&quot;');
 
+// Item marcado com o prefixo PRIORIDADE: ganha o selo vermelho.
+const escP = (s) => { const t = String(s ?? ''); return /^PRIORIDADE:\s*/.test(t)
+  ? '<span class="selo-pri">PRIORIDADE</span>' + esc(t.replace(/^PRIORIDADE:\s*/, ''))
+  : esc(t); };
+
 const NIVEIS = ['Alta Direção', 'Gerência', 'Operacional', 'Suporte Administrativo'];
 
 /* ------------------------------------------------------------------ carga */
 async function carregar() {
   const nomes = ['manual', 'cargos', 'processo', 'treinamentos', 'documentos', 'downloads', 'checklists'];
   const partes = await Promise.all(
-    nomes.map(n => fetch(`dados/${n}.json?v=6`).then(r => {
+    nomes.map(n => fetch(`dados/${n}.json?v=7`).then(r => {
       if (!r.ok) throw new Error(`${n}.json: ${r.status}`);
       return r.json();
     }))
@@ -259,7 +264,7 @@ function linhaItem(item, comQuem = true) {
     `<span class="selo ${o[0].toLowerCase()}">${esc(o)}</span>`).join('');
   return `<div class="item${item.repete ? ' e-repetido' : ''}">
     <span class="marca-item" aria-hidden="true">${item.repete ? '↻' : '◦'}</span>
-    <span class="texto-item">${esc(item.texto)}${selos}${seloRepete(item.repete)}
+    <span class="texto-item">${escP(item.texto)}${selos}${seloRepete(item.repete)}
       ${item.repete && item.repete.desdobra ? `<span class="desdobra">Na prática são ${item.repete.desdobra.length} cobranças: ${
         item.repete.desdobra.map(d => `${esc(d.titulo)} (${CADENCIA[d.cada] || d.cada})`).join(' · ')}</span>` : ''}
       ${item.repete && item.repete.nota ? `<span class="desdobra">${esc(item.repete.nota)}</span>` : ''}
@@ -408,7 +413,7 @@ function paginaCargo(id) {
       <div class="cartao" style="margin-top:var(--e4)">
         <h4>${esc(titulo)} <span class="legenda">· ${itens.length} itens</span></h4>
         ${itens.map(t => `<div class="item"><span class="marca-item">◦</span>
-          <span class="texto-item">${esc(t)}</span></div>`).join('')}
+          <span class="texto-item">${escP(t)}</span></div>`).join('')}
       </div>`).join('')}
   </div>
 
@@ -541,7 +546,7 @@ function paginaDownloads() {
             <td>${esc(a.nome)}</td>
             <td><span class="selo ${a.ext === 'pdf' ? 'c' : 'u'}">${esc(a.ext)}</span>
                 ${a.tam ? `<span class="legenda"> ${esc(a.tam)}</span>` : ''}</td>
-            <td><a href="${baixar(a.id)}">Baixar ↓</a></td>
+            <td><a href="${a.arq ? esc(a.arq) : baixar(a.id)}"${a.arq ? ' download' : ''}>Baixar ↓</a></td>
           </tr>`).join('')}
         </tbody>
       </table>

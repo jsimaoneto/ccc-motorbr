@@ -271,6 +271,13 @@
      "titulo": "Antes de sair",
      "itens": [
       {
+       "texto": "PRIORIDADE: Conferir o nível de combustível antes de movimentar o veículo, em qualquer carro e qualquer origem (estoque, consignado ou zero km); tanque insuficiente para o trajeto é abastecido antes da saída",
+       "quem": "Motorista / Consultor",
+       "origens": [
+        "Todos"
+       ]
+      },
+      {
        "texto": "Solicitação registrada: destino, serviço, prazo e quem recebe no destino",
        "quem": "Quem pediu o translado / Motorista",
        "origens": [
@@ -1482,6 +1489,16 @@
    {
     "fase": "3",
     "fase_titulo": "Translado do veículo",
+    "grupo": "Antes de sair",
+    "texto": "PRIORIDADE: Conferir o nível de combustível antes de movimentar o veículo, em qualquer carro e qualquer origem (estoque, consignado ou zero km); tanque insuficiente para o trajeto é abastecido antes da saída",
+    "quem": "Motorista / Consultor",
+    "origens": [
+     "Todos"
+    ]
+   },
+   {
+    "fase": "3",
+    "fase_titulo": "Translado do veículo",
     "grupo": "No destino e na volta",
     "texto": "Na retirada: conferir o serviço executado contra a ordem de serviço e refazer as fotos",
     "quem": "Motorista / Consultor",
@@ -2443,6 +2460,16 @@
     "fase": "3",
     "fase_titulo": "Translado do veículo",
     "grupo": "Antes de sair",
+    "texto": "PRIORIDADE: Conferir o nível de combustível antes de movimentar o veículo, em qualquer carro e qualquer origem (estoque, consignado ou zero km); tanque insuficiente para o trajeto é abastecido antes da saída",
+    "quem": "Motorista / Consultor",
+    "origens": [
+     "Todos"
+    ]
+   },
+   {
+    "fase": "3",
+    "fase_titulo": "Translado do veículo",
+    "grupo": "Antes de sair",
     "texto": "Solicitação registrada: destino, serviço, prazo e quem recebe no destino",
     "quem": "Quem pediu o translado / Motorista",
     "origens": [
@@ -3019,9 +3046,9 @@
    }
   ]
  },
- "total": 125,
+ "total": 126,
  "recorrentes": 15,
- "unicos": 110,
+ "unicos": 111,
  "eixos": {
   "veiculo": "repete enquanto aquele veículo está no pátio; para quando sai da loja ou é entregue",
   "lead": "repete enquanto aquela negociação está aberta; para quando fecha ou é marcada como perdida",

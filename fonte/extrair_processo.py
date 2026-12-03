@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Exporta o processo de vendas (13 fases, 125 itens) de processo-vendas/gerar.py
+"""Exporta o processo de vendas (13 fases, 126 itens) de processo-vendas/gerar.py
 para dados/processo.json, e monta a visao por cargo a partir do mesmo dado.
 
 gerar.py continua sendo a fonte unica. Rodar de novo quando ele mudar:
@@ -87,7 +87,7 @@ for fase in fases:
 desconhecidos = sorted({p.strip() for f in fases for g in f["grupos"] for i in g["itens"]
                         for p in i["quem"].split("/") if p.strip() not in ROTULOS})
 assert not desconhecidos, f"rotulo de responsavel fora do mapa: {desconhecidos}"
-assert total == 125, f"esperava 125 itens, achei {total}"
+assert total == 126, f"esperava 126 itens, achei {total}"
 # Se o texto de um item mudou em gerar.py, a regra dele nao casa mais: avisa em vez
 # de publicar um site que perdeu a recorrencia em silencio.
 assert not pendentes, ("regra de recorrencia que nao casou com nenhum item "

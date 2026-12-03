@@ -372,3 +372,11 @@ body.travado > .topo, body.travado > .corpo, body.travado > .rodape { display: n
   font-size: 11.5px; line-height: 1.5;
 }
 .aviso-senha b { color: var(--laranja-escuro); }
+
+/* Item prioritário (prefixo PRIORIDADE: no texto do item) */
+.selo-pri { display: inline-block; font-size: 10.5px; font-weight: 800; letter-spacing: .08em;
+  text-transform: uppercase; padding: 2px 7px; border-radius: 4px; margin-right: 7px;
+  background: var(--vermelho); color: #fff; vertical-align: 1px; }
+.item:has(.selo-pri) { background: var(--vermelho-fraco); border-left: 3px solid var(--vermelho);
+  padding-left: var(--e3); border-radius: var(--raio-p); }
+.item:has(.selo-pri) .marca-item { color: var(--vermelho); }
