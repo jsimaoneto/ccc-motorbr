@@ -3,47 +3,47 @@
   "pasta_docs": "https://drive.google.com/drive/folders/1HBLuIbmXGoi6g99dYp10MQskl7f1uMY8",
   "geral": [
     {
-      "titulo": "Manual Organizacional ABNT (v1.2)",
+      "titulo": "Manual Organizacional ABNT (v1.4)",
       "tipo": "Google Docs",
-      "id": "1jFfNgIIMjMoY1MO-UAEIPJ4TIKpsJPc1kU_DMoKGDYQ",
-      "nota": "manual completo, 13 cargos · cópia no Drive; a versão atual fica na página Download"
+      "id": "1XV2G-8Q_d80GyTEmuHZjWqtgRg1O37DGChkEkUCVJko",
+      "nota": "manual completo, 13 cargos"
     },
     {
       "titulo": "Manual Organizacional ABNT (PDF)",
       "tipo": "PDF",
-      "id": "1rAVAJkQwL3iUNrS_qStI6rQpoNtTFMqQ",
-      "nota": "versão com a paginação certa · cópia no Drive; a versão atual fica na página Download"
+      "id": "14VAVdirmz9XNUSlMGkMzp8fVkuR9hmfg",
+      "nota": "v1.4, com a paginação certa"
     },
     {
       "titulo": "Manual Guia do Processo de Vendas",
       "tipo": "PDF",
-      "id": "1xRVugon3e9zpMnn2F2smfx88G6P7AgId",
-      "nota": "as 13 fases impressas · cópia no Drive; a versão atual fica na página Download"
+      "id": "1mRKUR_MN79xkPAOpWBkcX7NiVPBjKNFI",
+      "nota": "as 13 fases impressas, 126 itens"
     },
     {
       "titulo": "Resumo CBO e Checklists de Cargos",
       "tipo": "PDF",
-      "id": "1GyyrwC34TiUqu4Jvx_2XrrTwp5XLatn5",
-      "nota": "um resumo por cargo · cópia no Drive; a versão atual fica na página Download"
+      "id": "1hJho5Jjpw_lZJOFqGnoI4viBly0mzoEv",
+      "nota": "um resumo por cargo"
     },
     {
       "titulo": "Fluxograma Geral do Processo de Vendas",
       "tipo": "Google Docs",
-      "id": "1fWb3Pf1q1fyIy_LDQ-5QKV1pDfWJowhvlg88T8wd16g",
-      "nota": "125 itens em 13 fases"
+      "id": "13pXH85xdECeIpfSdtKJwP9DcwtoMw6zcI7a9crC0yn8",
+      "nota": "126 itens em 13 fases"
     },
     {
       "titulo": "Fluxograma Atual do Processo de Vendas",
       "tipo": "Google Docs",
-      "id": "1whAzBoaYneGevQO-cHRrUEAguT2-kMUYHi12MHmXlHs",
+      "id": "1r-C2ZlMqsgVylglemmnahjfnOywp6As3fCQ99mJC3Xc",
       "nota": "visão do que já está em uso"
     }
   ],
   "por_cargo": {
     "consultor": {
-      "fluxograma": "1lc3YMdF-t666BKtBLkw58jOqBS9Dp4YZmpgBRE7F6mQ",
+      "fluxograma": "1NyF_eZw5PYbETGINic_WGNwv2x8bJ0vy6QlBb6YW2XU",
       "treinamento": "1KN73qhtLLG5jXhGZR4Kidr8LEqgvO3VGchx3DdFgzjc",
-      "dia1": "1kMZGbo_WwSZ3NwMb8oj5mh8gG7hEHBHdWYIZpbpI1PI"
+      "dia1": "13CULtJGCBTMToMD_ebpgYDIDwfwXmeP-5dVJTprTwxA"
     },
     "financ": {
       "fluxograma": "1A8_LZ0QP6InUBKZQucfvsU30TLPSTtIxGgF-w6GijL4",
@@ -70,9 +70,9 @@
       "treinamento": "19F9K9M8UaVqhY5aQhbfW_bXq0qLV1r3sOMnOWxFqH8Y"
     },
     "motorista": {
-      "fluxograma": "1ZMgwAIHEbRhYYiaO52aRCFpzpZ5ry7NMl41jxn3jz64",
+      "fluxograma": "1de7h7gqGrPeZL6L-93G2_xr3Tn2ZAfIXyX81mawYGRQ",
       "treinamento": "1p_nnYSnJhV9ctsdESI8zIHzxta8fpb80unwTzI7lQrg",
-      "dia1": "1rnMzBghaUUwo8RsJeOGnj-22k67RJH-YWSxs9IKQQSc"
+      "dia1": "1LyE8sWh4ebGSFX22XgVZHkoVYB-Tamro5EgtC2z3Ik8"
     },
     "asg": {
       "fluxograma": "1Kl8N3xP8Gd-hriqQ2a21lCgZHtNws6SdCVSIWTXED1k",

@@ -20,7 +20,7 @@ const NIVEIS = ['Alta Direção', 'Gerência', 'Operacional', 'Suporte Administr
 async function carregar() {
   const nomes = ['manual', 'cargos', 'processo', 'treinamentos', 'documentos', 'downloads', 'checklists'];
   const partes = await Promise.all(
-    nomes.map(n => fetch(`dados/${n}.json?v=7`).then(r => {
+    nomes.map(n => fetch(`dados/${n}.json?v=8`).then(r => {
       if (!r.ok) throw new Error(`${n}.json: ${r.status}`);
       return r.json();
     }))
